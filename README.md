@@ -57,7 +57,7 @@ All methods use stratified 5-fold cross-validation. We stratified the cardiac su
 
 As described in the [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11833467/), Washington University’s Human Research Protection Office did not permit sharing patient-level data. The original [training](train.py) and [evaluation](test.py) scripts require those records and the study’s fold assignments.
 
-The [example generator](examples/generate.py) creates all 12 synthetic inputs and [labels](examples/outcomes.csv) from a fixed seed without reading patient records. Each input follows the [663-feature schema](schema.py) with 163 structured fields and 500 placeholders for procedure-text features.
+We provide [synthetic inputs](examples/inputs.csv) and [outcome labels](examples/outcomes.csv) so you can run the examples without access to patient records.
 
 ## Citations <a name="citations"></a>
 
