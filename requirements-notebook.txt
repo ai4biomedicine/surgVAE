@@ -1,0 +1,5 @@
+-r requirements-inference.txt
+jupyterlab
+matplotlib>=3.7
+captum>=0.8
+ipywidgets

@@ -12,6 +12,19 @@ surgVAE is a unified model with auxiliary predictors tailored for N = 6 importan
 
 ![Pipeline](https://github.com/user-attachments/assets/7adf3f35-971b-44c9-8208-170f5dc92098)
 
+# Inference and examples
+
+Run surgVAE on [12 synthetic samples](examples/inputs.csv) using Python 3.11 and a CPU.
+
+```bash
+python -m pip install -r requirements-inference.txt
+python inference.py
+```
+
+The first run downloads the [pretrained fold 0 model](https://doi.org/10.6084/m9.figshare.26213066.v2) (about 870 MiB) and saves predictions for all six outcomes to `outputs/predictions.csv`.
+
+Explore the [inference](examples/inference.ipynb) and [Integrated Gradients](examples/interpret.ipynb) notebooks, or see the [examples guide](examples/README.md) for Colab links, input formats and tests.
+
 # Train & test settings
 
 All methods are trained and tested under stratified 5-fold cross-validation, with slight differences in their settings.

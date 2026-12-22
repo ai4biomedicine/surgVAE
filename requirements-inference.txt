@@ -1,0 +1,5 @@
+numpy>=1.26
+pandas>=2.0
+# The published pickles embed legacy non-ZIP tensor storages.
+torch==2.12.0
+scikit-learn>=1.3
